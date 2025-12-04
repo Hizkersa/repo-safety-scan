@@ -1,0 +1,89 @@
+{
+  "report": {
+    "repo_path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_",
+    "total_files_scanned": 36,
+    "summary_counts": {
+      "dangerous_keyword": 0,
+      "secret": 0,
+      "suspicious_import": 0,
+      "shell_execution": 0,
+      "obfuscated_string": 9,
+      "binary_present": 14,
+      "setup_entrypoint": 0,
+      "requirements_suspicious": 0,
+      "network_access": 0
+    },
+    "risk_score_0_100": 62,
+    "details": [
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/shallow",
+        "type": "obfuscated_string",
+        "match": "05eb71f020c24bf7fbb92005dc4e83e694ada7a5"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/packed-refs",
+        "type": "obfuscated_string",
+        "match": "05eb71f020c24bf7fbb92005dc4e83e694ada7a5"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/logs/HEAD",
+        "type": "obfuscated_string",
+        "match": "0000000000000000000000000000000000000000"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/logs/HEAD",
+        "type": "obfuscated_string",
+        "match": "05eb71f020c24bf7fbb92005dc4e83e694ada7a5"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/logs/refs/heads/main",
+        "type": "obfuscated_string",
+        "match": "0000000000000000000000000000000000000000"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/logs/refs/heads/main",
+        "type": "obfuscated_string",
+        "match": "05eb71f020c24bf7fbb92005dc4e83e694ada7a5"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/logs/refs/remotes/origin/HEAD",
+        "type": "obfuscated_string",
+        "match": "0000000000000000000000000000000000000000"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/logs/refs/remotes/origin/HEAD",
+        "type": "obfuscated_string",
+        "match": "05eb71f020c24bf7fbb92005dc4e83e694ada7a5"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/refs/heads/main",
+        "type": "obfuscated_string",
+        "match": "05eb71f020c24bf7fbb92005dc4e83e694ada7a5"
+      },
+      {
+        "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_",
+        "type": "binary_present",
+        "files": [
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/commit-msg.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/pre-rebase.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/sendemail-validate.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/pre-commit.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/applypatch-msg.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/fsmonitor-watchman.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/pre-receive.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/prepare-commit-msg.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/post-update.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/pre-merge-commit.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/pre-applypatch.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/pre-push.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/update.sample",
+          "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-c7p743u_/.git/hooks/push-to-checkout.sample"
+        ]
+      }
+    ]
+  },
+  "simulation_notes": [
+    "Simulator keywords found in README/LICENSE: ['simulator', 'simulation', 'educational', 'example', 'ransomware simulator']",
+    "Risk score lowered from 97 to 62 due to README hints of simulation/demo."
+  ]
+}

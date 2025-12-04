@@ -1,0 +1,42 @@
+{
+  "repo_path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5",
+  "total_files_scanned": 20,
+  "summary_counts": {
+    "dangerous_keyword": 0,
+    "secret": 0,
+    "suspicious_import": 0,
+    "shell_execution": 0,
+    "obfuscated_string": 0,
+    "binary_present": 14,
+    "setup_entrypoint": 0,
+    "requirements_suspicious": 0,
+    "network_access": 0
+  },
+  "risk_score_0_100": 35,
+  "details": [
+    {
+      "path": "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5",
+      "type": "binary_present",
+      "files": [
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/commit-msg.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/pre-rebase.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/sendemail-validate.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/pre-commit.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/applypatch-msg.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/fsmonitor-watchman.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/pre-receive.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/prepare-commit-msg.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/post-update.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/pre-merge-commit.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/pre-applypatch.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/pre-push.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/update.sample",
+        "/var/folders/v0/h51x1c6n7t791bp7fh554wcw0000gn/T/repo-scan-xv8za9e5/.git/hooks/push-to-checkout.sample"
+      ]
+    }
+  ],
+  "simulation_notes": [
+    "Simulator keywords found in README/LICENSE: ['example', 'sample']",
+    "Risk score lowered from 70 to 35 due to README hints of simulation/demo."
+  ]
+}
