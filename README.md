@@ -1,111 +1,98 @@
-# Repo Safety Scan
+# Repo Safety Scan – AI‑Enhanced Repository Risk Analyzer
 
-Static Risk Analyzer for Untrusted GitHub Repositories
+Repo Safety Scan is a Python-based security tool designed to evaluate the safety of GitHub repositories before they are executed locally. It performs static analysis, risk scoring, malicious pattern detection, and integrates Artificial Intelligence (Gemini API or any LLM API) to reduce false positives and generate structured security reports.
 
-Repo Safety Scan is a cross-platform, read-only static analysis tool designed to evaluate the security risk of unknown GitHub repositories before executing any code.
-It helps identify malicious or unsafe patterns such as obfuscation, suspicious imports, hidden binaries, or system-level execution attempts.
+This project was created to help developers, students, and security analysts safely review unknown or potentially dangerous repositories without executing the code.
 
-This tool is especially useful for:
-	•	Cybersecurity students
-	•	Malware analysts
-	•	Developers reviewing unfamiliar repositories
-	•	Anyone who wants a safety layer before running external code
+## Features
 
+### Static Analysis
+- Scans files for:
+  - dangerous imports
+  - obfuscated strings
+  - shell execution functions
+  - embedded binaries
+  - suspicious patterns
+  - possible secrets
+  - network calls
+- Calculates a numerical risk score from 0 to 100.
 
-Features:
-	•	Static analysis only — files are scanned, never executed
-	•	Automatic GitHub cloning into a temporary sandbox
-	•	0–100 security risk scoring
-	•	JSON report generation
-	•	Detection of suspicious indicators, including:
-	•	Obfuscated strings
-	•	Dangerous imports
-	•	Shell execution patterns (os.system, subprocess)
-	•	Embedded binaries or executables
-	•	Potential malware markers
-	•	Simulation/Demo heuristic:
-	•	Reduces false positives for educational or simulation repositories
-	•	Automatic cleanup of temporary cloned repositories
+### AI-Assisted Validation
+The integrated LLM evaluates:
+- whether flagged indicators are truly dangerous  
+- whether findings are false positives  
+- risk relevance for zero-day–like behaviors  
+- unusual or unsafe repository structures  
+- files that may evade traditional heuristics  
 
+The AI also generates a structured summary with:
+- main risks  
+- recommended actions  
+- likelihood of exploitability  
+- classification of the repository (safe / unsafe / simulator / dual-use)  
 
-# Installation
+### Safe-by-Design Architecture
+- Files are analyzed strictly in **read-only mode**  
+- No execution of cloned code  
+- All analysis happens inside an isolated temporary directory  
 
-Clone this repository:
-```bash
-git clone https://github.com/<your_username>/repo-safety-scan.git
-cd repo-safety-scan
-```
-Ensure you have Python 3 installed:
+### Simulation/Demo Detection
+Automatically detects keywords such as:
+- simulator
+- educational
+- demo
+- example
+to reduce false positives for training repositories.
 
-python3 --version
+## Requirements
 
-(No external dependencies required; only Python’s standard library is used.)
+- Python 3.10+
+- `requests`
+- `pathlib`
+- `argparse`
+- `google-generativeai` or compatible LLM client
 
-⸻
-
-# Usage
-
-Run a scan on any GitHub repository:
-
-```bash
-python3 repo_safety_scan.py --url <github_repo_url> --out report.json
-```
-
-Example:
-```bash
-python3 repo_safety_scan.py --url https://github.com/Hizkersa/ransomtest-ransomware-simulator.git --out report.json
-```
-
-Optional: assume the repository is a known simulation/demo (reduces false positives):
+Install dependencies:
 
 ```bash
-python3 repo_safety_scan.py --url <url> --out report.json --assume-simulation
+pip install -r requirements.txt
 ```
 
-Sample Output
+ Make sure to set your Gemini API key:
+ ```bash
+ export GEMINI_API_KEY="your_key_here"
+ ```
+
+## Usage
+
+Analyze a repository by URL
+```bash
+python3 repo_safety_scan.py --url https://github.com/user/repository --out report.json
+```
+
+Force AI simulation recognition:
 
 ```bash
-
-[+] Cloning https://github...
-[+] Analyzing (read-only)...
-Repository scanned: /tmp/repo-scan-xyz
-Files scanned: 36
-Risk score: 62
-
-Simulation notes:
- - Keywords found: ['simulation', 'educational']
- - Risk lowered from 97 to 62
-
-[+] Report saved to report.json
-[+] Temporary directory removed.
+python3 repo_safety_scan.py --url <repo> --out report.json --assume-simulation
 ```
 
-
-JSON Report Example
+## Output
 
 ```bash
-{
-  "repo_url": "https://github.com/example/repo",
-  "risk_score": 62,
-  "files_scanned": 36,
-  "detections": {
-    "obfuscated_strings": 9,
-    "binary_present": 14,
-    "dangerous_import": 0,
-    "shell_execution": 0
-  },
-  "simulation_notes": {
-    "trusted_simulation": true,
-    "keywords": ["simulation", "educational"]
-  }
-}
+[+] Cloning repository...
+[+] Running AI-assisted static analysis (read-only)...
+Repository analyzed: AI_ANALYZED_REPO
+Files scanned: 142
+Risk score: 28
+AI Summary:
+ - Low-risk educational repository
+ - No active exploitation code detected
+ - Minor obfuscation patterns considered safe
+
+Report saved to report.json
 ```
 
-# Contributing
-
-Contributions, pull requests, and feature ideas are welcome.
-If you find a false positive or want to propose new detection heuristics, feel free to open an issue.
-
-# License
+## License
 
 MIT License.
+This project is intended for educational and defensive security 
